@@ -58,7 +58,7 @@ export default function Landing({ onStart }: { onStart: () => void }) {
           {/* BADGE SUPERIEUR */}
           <div className="top-badge">
             <span className="live-dot"></span>
-            <span className="badge-txt">PROJET FIN D'ÉTUDE • 2026</span>
+            <span className="badge-txt">PROJET ML • 2026</span>
           </div>
 
           {/* TITRE MASSIF */}
