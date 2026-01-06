@@ -4,7 +4,59 @@ export const project_prepa = [
   // ============================================================
   // PARTIE 1 : L'ARSENAL & LE PLAN (CELLULE 1)
   // ============================================================
+  // ============================================================
+  // PARTIE 0 : INTRODUCTION (CONTEXTE DU PROJET)
+  // ============================================================
   {
+    type: 'theory',
+    title: "Mission : Transformer la Data en Stratégie",
+    content: `
+**Le Problème (Business Case) :** 📉
+Imaginez un grand Centre Commercial (Mall). Il a des milliers de visiteurs, mais il est "aveugle".
+Il fait la même publicité pour tout le monde. C'est inefficace et coûteux.
+
+**La Solution Data Science :** 🧠
+Nous allons utiliser l'Intelligence Artificielle (Clustering) pour analyser la base de données clients.
+L'objectif n'est pas de prédire l'avenir, mais de **comprendre le présent**.
+
+**Notre Objectif :**
+Identifier des "Groupes Cachés" (Segments) de clients qui se ressemblent, pour permettre à l'équipe Marketing de lancer des campagnes ciblées.
+    `
+  },
+  {
+    type: 'interactive-code',
+    title: "La Feuille de Route (Roadmap)",
+    globalExplanation: "🎓 **Pour la Présentation** : Cette slide sert de 'Sommaire Interactif'. Expliquez que le projet va suivre une méthodologie scientifique rigoureuse en 4 étapes, de la donnée brute jusqu'à la décision finale.",
+    code: `# Notre plan d'attaque pour ce projet
+
+def projet_data_science():
+    print("🚀 Démarrage du Protocole de Segmentation...")
+    
+    # ÉTAPE 1 : Préparation
+    # On génère et nettoie la donnée (Data Cleaning)
+    dataset = preparer_donnees()
+    
+    # ÉTAPE 2 : Normalisation
+    # On met tout le monde sur la même échelle (Scaling)
+    data_scaled = standardiser(dataset)
+    
+    # ÉTAPE 3 : Recherche du K (Elbow Method)
+    # On cherche le nombre idéal de groupes
+    k_optimal = trouver_le_coude(data_scaled)
+    
+    # ÉTAPE 4 : Clustering Final
+    # On applique les algorithmes (K-Means, K-Medoids...)
+    resultats = segmenter_clients(k_optimal)
+    
+    return "✅ Mission Accomplie : Clients Segmentés"`,
+    explanations: [
+      { line: 3, text: "Le but : Transformer des chiffres bruts en décision marketing claire." },
+      { line: 7, text: "Phase 1 : On ne peut pas cuisiner avec des ingrédients sales. On nettoie la data d'abord." },
+      { line: 11, text: "Phase 2 : Indispensable. On ne compare pas des salaire (10k) avec des âges (30) sans mise à niveau." },
+      { line: 15, text: "Phase 3 : L'IA ne devine pas tout. On utilise la méthode mathématique 'Elbow' pour trouver le bon nombre de groupes." },
+      { line: 19, text: "Phase 4 : Le Grand Tournoi. On teste plusieurs algorithmes pour trouver le meilleur." }
+    ]
+  },{
     type: 'theory',
     title: "Phase 1 : L'Arsenal Technique & La Solution MacGyver",
     content: `
