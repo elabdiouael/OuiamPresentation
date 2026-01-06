@@ -9,7 +9,6 @@ export default function Landing({ onStart }: { onStart: () => void }) {
   const [mouse, setMouse] = useState({ x: 0, y: 0, centerX: 0, centerY: 0 });
 
   useEffect(() => {
-    // Petit délai pour être sûr que le CSS est chargé avant d'afficher
     setTimeout(() => {
       setMounted(true);
     }, 100);
@@ -53,44 +52,42 @@ export default function Landing({ onStart }: { onStart: () => void }) {
         }}
       >
         
-        {/* HERO CONTENT (Caché par défaut pour éviter le Flash) */}
+        {/* HERO CONTENT */}
         <div className={`hero-content ${mounted ? 'active' : ''}`}>
           
           {/* BADGE SUPERIEUR */}
           <div className="top-badge">
             <span className="live-dot"></span>
-            <span className="badge-txt">SYSTEM ONLINE • V2.0</span>
+            <span className="badge-txt">PROJET FIN D'ÉTUDE • 2026</span>
           </div>
 
           {/* TITRE MASSIF */}
           <h1 className="mega-title">
-            <span className="line line-1">MASTER THE</span>
-            <span className="line line-2">ALGORITHM.</span>
+            <span className="line line-1">CLUSTERING</span>
+            <span className="line line-2">ANALYSIS.</span>
           </h1>
 
           {/* SOUS-TITRE */}
           <div className="sub-container">
             <div className="vertical-bar"></div>
             <p className="description">
-              Devenez un <strong>Ingénieur Data Confirmé</strong>. <br/>
-              Une approche structurelle du code brut à l'intelligence artificielle.
+              Segmentation Client via <strong>K-Means & K-Medoids</strong>. <br/>
+              Une approche Data Science pour la prise de décision stratégique.
             </p>
           </div>
 
-          {/* SIGNATURE DE L'ARCHITECTE (Position Fixée) */}
+          {/* SIGNATURE DE L'ARCHITECTE */}
+          {/* ⚠️ CHANGE ICI LE NOM DE L'ÉTUDIANTE ⚠️ */}
           <div className="architect-badge">
-            <div className="arch-avatar">L</div>
+            <div className="arch-avatar">O</div>
             <div className="arch-info">
-              <span className="arch-label">Realized by</span>
-              <span className="arch-name">ELABDI OUAIL</span>
-              <span className="arch-role">Prof & Ingénieur</span>
             </div>
           </div>
 
           {/* BOUTON D'ENTRÉE */}
           <button onClick={onStart} className="enter-btn">
             <span className="btn-bg"></span>
-            <span className="btn-text">INITIALISER LE PROTOCOLE</span>
+            <span className="btn-text">LANCER LA PRÉSENTATION</span>
             <span className="btn-icon">→</span>
           </button>
 
@@ -100,16 +97,16 @@ export default function Landing({ onStart }: { onStart: () => void }) {
       {/* FOOTER */}
       <div className={`footer-hud ${mounted ? 'visible' : ''}`}>
         <div className="hud-item">
-          <span className="hud-label">LATENCY</span>
-          <span className="hud-val text-green">12ms</span>
+          <span className="hud-label">DATASET</span>
+          <span className="hud-val text-green">MALL CUSTOMERS</span>
         </div>
         <div className="hud-item">
           <span className="hud-label">CORE</span>
           <span className="hud-val">PYTHON 3.10</span>
         </div>
         <div className="hud-item">
-          <span className="hud-label">SECURE</span>
-          <span className="hud-val text-blue">ENCRYPTED</span>
+          <span className="hud-label">STATUS</span>
+          <span className="hud-val text-blue">READY</span>
         </div>
       </div>
 
@@ -140,13 +137,13 @@ export default function Landing({ onStart }: { onStart: () => void }) {
           transition: transform 0.1s ease-out; transform-style: preserve-3d;
         }
 
-        /* --- CONTENT (Anti-Flash Fix) --- */
+        /* --- CONTENT --- */
         .hero-content {
           text-align: center;
           display: flex; flex-direction: column; align-items: center;
           transform: translateZ(50px);
-          opacity: 0; /* CACHÉ PAR DÉFAUT */
-          transition: opacity 1s ease; /* Transition douce */
+          opacity: 0;
+          transition: opacity 1s ease;
         }
         .hero-content.active { opacity: 1; }
 
@@ -189,14 +186,14 @@ export default function Landing({ onStart }: { onStart: () => void }) {
         .description { text-align: left; font-size: 1.1rem; color: #888; line-height: 1.5; }
         .description strong { color: #fff; font-weight: 500; }
 
-        /* Architect Badge (CORRECTED POSITION) */
+        /* Architect Badge */
         .architect-badge {
           position: absolute;
-          right: -50px; /* Moins loin */
-          top: 60%; /* Ajusté */
+          right: -50px; 
+          top: 60%; 
           display: flex; flex-direction: column; align-items: center; gap: 10px;
           opacity: 0; transform: translateX(20px); transition: all 1s 0.6s ease;
-          width: 150px; /* Largeur fixe pour éviter le drift */
+          width: 150px;
         }
         .active .architect-badge { opacity: 1; transform: translateX(0); }
 
@@ -204,9 +201,9 @@ export default function Landing({ onStart }: { onStart: () => void }) {
           width: 60px; height: 60px; border-radius: 50%;
           border: 1px solid rgba(255,255,255,0.2);
           display: flex; align-items: center; justify-content: center;
-          font-weight: bold; color: #fff; font-size: 2rem; /* Taille "L" */
+          font-weight: bold; color: #fff; font-size: 2rem;
           background: #000;
-          font-family: 'Times New Roman', serif; /* Font Death Note style */
+          font-family: 'Times New Roman', serif;
           box-shadow: 0 0 20px rgba(0,0,0,0.8);
         }
         .arch-info { display: flex; flex-direction: column; text-align: center; }
@@ -254,7 +251,6 @@ export default function Landing({ onStart }: { onStart: () => void }) {
           .vertical-bar { width: 40px; height: 2px; margin-bottom: 10px; }
           .description { text-align: center; font-size: 1rem; padding: 0 10px; }
           
-          /* Mobile Badge Placement */
           .architect-badge { 
             position: relative; right: auto; top: auto; margin-top: 40px; margin-bottom: 20px; 
             transform: none !important; opacity: 1 !important; 
